@@ -64,6 +64,8 @@ img, svg { display: block; }
 .skip-link:focus { transform: translateY(0); }
 
 :focus-visible { outline: 2px solid var(--orange); outline-offset: 4px; }
+.mobile-menu :focus-visible, .project-prompt :focus-visible { outline: 2px solid #fff; box-shadow: 0 0 0 4px var(--ink); }
+.form-options label:has(input:focus-visible) { outline: 2px solid var(--ink); outline-offset: -4px; box-shadow: inset 0 0 0 2px var(--paper); }
 
 .hidden-field { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
@@ -183,6 +185,7 @@ img, svg { display: block; }
 .hero__number { position: absolute; z-index: 0; right: -1.5vw; bottom: -7vw; color: transparent; -webkit-text-stroke: 1px rgba(17,25,25,.15); font: 300 30vw/.8 var(--serif); letter-spacing: -.1em; }
 
 .blueprint-house { position: relative; width: 100%; height: 100%; min-height: 360px; }
+.house-stage { width: 100%; height: 100%; min-height: inherit; }
 .blueprint-house canvas { position: relative; z-index: 1; }
 .blueprint-house__label { position: absolute; z-index: 2; left: 4%; bottom: 8%; display: flex; gap: 22px; font: 400 8px/1 var(--mono); letter-spacing: .11em; }
 .blueprint-house__label span:first-child { color: var(--orange); }
@@ -349,12 +352,12 @@ img, svg { display: block; }
   .hero { min-height: 820px; height: 100svh; padding: 68px 18px 0; }
   .hero::before { top: 68px; left: 20%; }
   .hero__meta { top: 88px; left: 18px; right: 18px; justify-content: space-between; gap: 10px; }
-  .hero__copy { width: 100%; padding-top: 94px; }
+  .hero__copy { position: static; width: 100%; padding-top: 94px; }
   .hero .eyebrow { position: relative; z-index: 5; }
   .hero h1 { position: relative; z-index: 4; margin-top: 15px; font-size: clamp(70px, 23vw, 98px); line-height: .76; }
-  .hero__statement { position: absolute; top: calc(100svh - 225px); left: 0; margin: 0; font-size: 32px; }
-  .hero__intro { position: absolute; top: calc(100svh - 180px); left: 0; width: 92%; margin: 0; font-size: 13px; line-height: 1.48; }
-  .hero__actions { position: absolute; top: calc(100svh - 88px); left: 0; right: 0; margin: 0; }
+  .hero__statement { position: absolute; z-index: 5; top: calc(100svh - 225px); left: 0; margin: 0; font-size: 32px; }
+  .hero__intro { position: absolute; z-index: 5; top: calc(100svh - 180px); left: 0; width: 92%; margin: 0; font-size: 13px; line-height: 1.48; }
+  .hero__actions { position: absolute; z-index: 6; top: calc(100svh - 88px); left: 0; right: 0; margin: 0; }
   .hero__actions .button { flex: 1; }
   .hero__actions .text-link { display: none; }
   .hero__scene { inset: 310px -23% 220px -18%; }

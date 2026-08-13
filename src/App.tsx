@@ -15,16 +15,32 @@ const BlueprintHouse = lazy(() =>
   import('./components/BlueprintHouse').then((module) => ({ default: module.BlueprintHouse })),
 )
 
-function HouseStudy(props: BlueprintHouseProps) {
+function HouseStudy({ eager = false, ...props }: BlueprintHouseProps & { eager?: boolean }) {
+  const stageRef = useRef<HTMLDivElement>(null)
+  const [visible, setVisible] = useState(eager)
+
+  useEffect(() => {
+    if (eager || !stageRef.current) return
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting), { rootMargin: '320px 0px' })
+    observer.observe(stageRef.current)
+    return () => observer.disconnect()
+  }, [eager])
+
   return (
-    <Suspense fallback={
-      <div className="house-loader" aria-hidden="true">
-        <svg viewBox="0 0 240 160"><path d="M24 130h192V58L170 22H61L24 58zM24 58h192M71 130V84h42v46M139 76h46v31h-46" /></svg>
-        <span>Preparing drawing study</span>
-      </div>
-    }>
-      <BlueprintHouse {...props} />
-    </Suspense>
+    <div ref={stageRef} className="house-stage">
+      <Suspense fallback={<HouseLoader />}>
+        {visible ? <BlueprintHouse {...props} /> : <HouseLoader />}
+      </Suspense>
+    </div>
+  )
+}
+
+function HouseLoader() {
+  return (
+    <div className="house-loader" aria-hidden="true">
+      <svg viewBox="0 0 240 160"><path d="M24 130h192V58L170 22H61L24 58zM24 58h192M71 130V84h42v46M139 76h46v31h-46" /></svg>
+      <span>Preparing drawing study</span>
+    </div>
   )
 }
 
@@ -56,6 +72,10 @@ function App() {
   useEffect(() => {
     const story = storyRef.current
     if (!story) return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setStoryProgress(1)
+      return
+    }
     const state = { value: 0.08 }
     const tween = gsap.to(state, {
       value: 1,
@@ -77,10 +97,11 @@ function App() {
     document.body.classList.toggle('menu-open', menuOpen)
     const main = document.querySelector('main')
     const footer = document.querySelector('footer')
+    let focusTimer: number | undefined
     if (menuOpen) {
       main?.setAttribute('inert', '')
       footer?.setAttribute('inert', '')
-      window.setTimeout(() => mobileMenuRef.current?.querySelector<HTMLAnchorElement>('a')?.focus(), 50)
+      focusTimer = window.setTimeout(() => mobileMenuRef.current?.querySelector<HTMLAnchorElement>('a')?.focus(), 50)
     } else {
       main?.removeAttribute('inert')
       footer?.removeAttribute('inert')
@@ -92,7 +113,7 @@ function App() {
         menuButtonRef.current?.focus()
       }
       if (event.key === 'Tab' && mobileMenuRef.current) {
-        const focusable = [...mobileMenuRef.current.querySelectorAll<HTMLElement>('a[href], button:not([disabled])')]
+        const focusable = [menuButtonRef.current, ...mobileMenuRef.current.querySelectorAll<HTMLElement>('a[href], button:not([disabled])')].filter(Boolean) as HTMLElement[]
         if (!focusable.length) return
         const first = focusable[0]
         const last = focusable[focusable.length - 1]
@@ -100,19 +121,21 @@ function App() {
         if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus() }
       }
     }
+    const desktopQuery = window.matchMedia('(min-width: 761px)')
+    const closeAtDesktop = () => {
+      if (desktopQuery.matches) setMenuOpen(false)
+    }
     document.addEventListener('keydown', onKeyDown)
+    desktopQuery.addEventListener('change', closeAtDesktop)
     return () => {
+      if (focusTimer) window.clearTimeout(focusTimer)
       document.body.classList.remove('menu-open')
       main?.removeAttribute('inert')
       footer?.removeAttribute('inert')
       document.removeEventListener('keydown', onKeyDown)
+      desktopQuery.removeEventListener('change', closeAtDesktop)
     }
   }, [menuOpen])
-
-  const selectProject = (type: ProjectType) => {
-    setProjectType(type)
-    window.setTimeout(() => document.querySelector('#approach')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120)
-  }
 
   return (
     <>
@@ -154,7 +177,7 @@ function App() {
             </div>
           </div>
           <div className="hero__scene">
-            <HouseStudy progress={0.82} projectType={projectType} mode="hero" />
+            <HouseStudy progress={0.82} projectType={projectType} mode="hero" eager />
           </div>
           <div className="hero__side-note" aria-hidden="true"><span>SCROLL TO ASSEMBLE</span><i /></div>
           <div className="hero__number" aria-hidden="true">01</div>
@@ -166,7 +189,7 @@ function App() {
             <h2 id="project-prompt-title">What are you planning?</h2>
             <p>Choose a starting point. The study will redraw itself around your project.</p>
           </div>
-          <ProjectSelector value={projectType} onChange={selectProject} />
+          <ProjectSelector value={projectType} onChange={setProjectType} />
         </section>
 
         <section className="story" id="approach" ref={storyRef}>

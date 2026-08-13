@@ -149,8 +149,8 @@ function House({ progress, projectType, activeLayer, mode }: BlueprintHouseProps
 
 function CameraRig({ mode = 'hero', progress }: { mode?: BlueprintHouseProps['mode']; progress: number }) {
   const camera = useRef<THREE.PerspectiveCamera>(null)
-  const { size } = useThree()
-  const isNarrow = size.width < 600
+  const canvasWidth = useThree((state) => state.size.width)
+  const isNarrow = canvasWidth < 600
   const target = mode === 'mini'
     ? [10.5, 8, 11]
     : mode === 'story'
@@ -166,7 +166,6 @@ function CameraRig({ mode = 'hero', progress }: { mode?: BlueprintHouseProps['mo
     camera.current.position.y = THREE.MathUtils.damp(camera.current.position.y, target[1], 3, delta)
     camera.current.position.z = THREE.MathUtils.damp(camera.current.position.z, z, 3, delta)
     camera.current.lookAt(0, 2.2, 0)
-    state.camera.updateProjectionMatrix()
   })
 
   return <PerspectiveCamera ref={camera} makeDefault position={target as [number, number, number]} fov={mode === 'mini' ? 39 : isNarrow ? 40 : 36} near={0.1} far={100} />

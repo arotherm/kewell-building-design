@@ -17,6 +17,9 @@ export function InquiryForm({ projectType, onProjectTypeChange }: InquiryFormPro
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle')
   const [location, setLocation] = useState('')
   const [details, setDetails] = useState('')
+  const [name, setName] = useState('')
+  const [phone, setPhone] = useState('')
+  const [email, setEmail] = useState('')
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -104,10 +107,10 @@ export function InquiryForm({ projectType, onProjectTypeChange }: InquiryFormPro
           <legend>Where should Jordan reply?</legend>
           <p>No account, no sales funnel. Just a direct project conversation.</p>
           <div className="field-row">
-            <label className="text-field"><span>Name</span><input name="name" autoComplete="name" required /></label>
-            <label className="text-field"><span>Phone <i>(optional)</i></span><input type="tel" name="phone" autoComplete="tel" /></label>
+            <label className="text-field"><span>Name</span><input name="name" value={name} onChange={(event) => setName(event.target.value)} autoComplete="name" required /></label>
+            <label className="text-field"><span>Phone <i>(optional)</i></span><input type="tel" name="phone" value={phone} onChange={(event) => setPhone(event.target.value)} autoComplete="tel" /></label>
           </div>
-          <label className="text-field"><span>Email</span><input type="email" name="email" autoComplete="email" required /></label>
+          <label className="text-field"><span>Email</span><input type="email" name="email" value={email} onChange={(event) => setEmail(event.target.value)} autoComplete="email" required /></label>
           {status === 'error' && <p className="form-error" role="alert">That did not send. Please check your connection and try once more.</p>}
         </fieldset>
       )}
