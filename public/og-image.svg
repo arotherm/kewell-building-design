@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f0eee7"/>
+  <g stroke="#111919" opacity=".08"><path d="M0 70h1200M0 140h1200M0 210h1200M0 280h1200M0 350h1200M0 420h1200M0 490h1200M0 560h1200"/><path d="M70 0v630M140 0v630M210 0v630M280 0v630M350 0v630M420 0v630M490 0v630M560 0v630M630 0v630M700 0v630M770 0v630M840 0v630M910 0v630M980 0v630M1050 0v630M1120 0v630"/></g>
+  <g transform="translate(72 70)"><path d="M0 82V0M4 46L51 0M18 32L78 84" fill="none" stroke="#111919" stroke-width="8"/><path d="M60 0h28v28" fill="none" stroke="#ff5a36" stroke-width="6"/></g>
+  <text x="72" y="245" fill="#111919" font-family="Georgia, serif" font-size="94" letter-spacing="-5">Start with the idea.</text>
+  <text x="72" y="340" fill="#3856ff" font-family="Georgia, serif" font-size="94" letter-spacing="-5">Leave with the plan.</text>
+  <path d="M72 390h1056" stroke="#111919" opacity=".35"/>
+  <text x="72" y="438" fill="#111919" font-family="monospace" font-size="19" letter-spacing="5">KEWELL BUILDING DESIGN</text>
+  <text x="72" y="535" fill="#111919" font-family="monospace" font-size="14" letter-spacing="3">BARRIE, ONTARIO  /  BUILDING DESIGN &amp; PERMIT DRAWINGS</text>
+  <g transform="translate(876 150)" fill="none" stroke="#111919" stroke-width="3"><path d="M0 160h240V20H0z"/><path d="M0 20L60-30h240L240 20"/><path d="M240 20l60-50v140l-60 50"/><path d="M34 160v-68h49v68M112 62h74v50h-74z"/><path d="M-25 184h290" stroke="#ff5a36"/><path d="M-25 176v16M265 176v16" stroke="#ff5a36"/></g>
+</svg>

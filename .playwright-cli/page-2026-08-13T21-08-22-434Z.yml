@@ -1,0 +1,234 @@
+- generic [ref=e2]:
+  - link "Skip to content" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e4]:
+    - link "Kewell Building Design home" [ref=e5] [cursor=pointer]:
+      - /url: "#top"
+      - generic "Kewell Building Design" [ref=e6]:
+        - generic [ref=e11]:
+          - strong [ref=e12]: KEWELL
+          - generic [ref=e13]: BUILDING DESIGN
+    - navigation "Main navigation" [ref=e14]:
+      - link "Approach" [ref=e15] [cursor=pointer]:
+        - /url: "#approach"
+      - link "Drawings" [ref=e16] [cursor=pointer]:
+        - /url: "#drawings"
+      - link "About" [ref=e17] [cursor=pointer]:
+        - /url: "#about"
+      - link "Discuss a project" [ref=e18] [cursor=pointer]:
+        - /url: "#contact"
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e25]: JORDAN KEWELL
+        - generic [ref=e26]: BARRIE, ONTARIO
+      - generic [ref=e27]:
+        - paragraph [ref=e28]: Building design & drawing support
+        - heading [level=1] [ref=e30]:
+          - text: Start withthe
+          - emphasis [ref=e31]: idea.
+        - paragraph [ref=e32]: Leave with the plan.
+        - paragraph [ref=e33]: Clear design thinking and detailed drawings for homes that are changing, growing, or just getting started.
+        - generic [ref=e34]:
+          - link "Discuss your project" [ref=e35] [cursor=pointer]:
+            - /url: "#contact"
+          - link "See how it takes shape" [ref=e39] [cursor=pointer]:
+            - /url: "#approach"
+      - img "Interactive addition building study" [ref=e43]:
+        - generic [ref=e47]:
+          - generic [ref=e48]: LIVE STUDY
+          - generic [ref=e49]: JK—A01
+      - generic [ref=e50]: SCROLL TO ASSEMBLE
+      - generic [ref=e53]: "01"
+    - region [ref=e54]:
+      - generic [ref=e55]:
+        - generic [ref=e56]: PROJECT STUDY
+        - generic [ref=e57]: 01—05
+      - generic [ref=e58]:
+        - heading "What are you planning?" [level=2] [ref=e59]
+        - paragraph [ref=e60]: Choose a starting point. The study will redraw itself around your project.
+      - radiogroup "Project type" [ref=e61]:
+        - radio "01 Addition" [checked] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: "01"
+          - text: Addition
+        - radio "02 Renovation" [ref=e64] [cursor=pointer]:
+          - generic [ref=e65]: "02"
+          - text: Renovation
+        - radio "03 Deck" [ref=e66] [cursor=pointer]:
+          - generic [ref=e67]: "03"
+          - text: Deck
+        - radio "04 New Home" [ref=e68] [cursor=pointer]:
+          - generic [ref=e69]: "04"
+          - text: New Home
+        - radio "05 Not Sure Yet" [ref=e70] [cursor=pointer]:
+          - generic [ref=e71]: "05"
+          - text: Not Sure Yet
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - generic [ref=e75]: FROM IDEA TO BUILT FORM
+          - generic [ref=e76]: 008%
+        - img "Interactive addition building study" [ref=e77]:
+          - generic [ref=e81]:
+            - generic [ref=e82]: LIVE STUDY
+            - generic [ref=e83]: JK—A01
+        - generic [ref=e84]:
+          - generic [ref=e85]: Proposed
+          - generic [ref=e87]: Current layer
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - paragraph [ref=e91]: A clearer way forward
+          - heading "A building doesn’t begin as a building." [level=2] [ref=e92]
+          - paragraph [ref=e93]: It begins as a set of questions. Jordan turns those questions into decisions—and those decisions into drawings.
+        - article [ref=e94]:
+          - generic [ref=e95]: "01"
+          - generic [ref=e96]:
+            - paragraph [ref=e97]: Begin
+            - heading "Bring the idea." [level=3] [ref=e98]
+            - paragraph [ref=e99]: A sketch, a photo, an address, or just the problem you are trying to solve can be enough to begin the conversation.
+        - article [ref=e100]:
+          - generic [ref=e101]: "02"
+          - generic [ref=e102]:
+            - paragraph [ref=e103]: Understand
+            - heading "Read the site." [level=3] [ref=e104]
+            - paragraph [ref=e105]: The property, existing building and local requirements shape what the project needs—and what is practical.
+        - article [ref=e106]:
+          - generic [ref=e107]: "03"
+          - generic [ref=e108]:
+            - paragraph [ref=e109]: Resolve
+            - heading "Develop the design." [level=3] [ref=e110]
+            - paragraph [ref=e111]: Massing, layout, circulation and exterior form become a coordinated direction you can understand before construction.
+        - article [ref=e112]:
+          - generic [ref=e113]: "04"
+          - generic [ref=e114]:
+            - paragraph [ref=e115]: Document
+            - heading "Make it legible." [level=3] [ref=e116]
+            - paragraph [ref=e117]: Plans, elevations, sections and details turn decisions into a drawing package others can review, price and build from.
+        - article [ref=e118]:
+          - generic [ref=e119]: "05"
+          - generic [ref=e120]:
+            - paragraph [ref=e121]: Move
+            - heading "Take the next step." [level=3] [ref=e122]
+            - paragraph [ref=e123]: With the project clearly documented, the path toward permit review and construction becomes far more organized.
+    - generic [ref=e124]:
+      - generic [ref=e125]:
+        - generic [ref=e126]: THE DRAWING SET
+        - generic [ref=e127]: EXPLODED VIEW
+      - generic [ref=e128]:
+        - paragraph [ref=e129]: More than a good-looking plan
+        - heading "Each drawing answers a different question." [level=2] [ref=e130]
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - text: EXPLODED AXONOMETRIC
+          - img "Interactive addition building study" [ref=e133]
+        - generic [ref=e137]:
+          - button "01 Existing conditions & site thinking Start with the property and what is already there." [ref=e138] [cursor=pointer]:
+            - generic [ref=e139]: "01"
+            - strong [ref=e140]: Existing conditions & site thinking
+            - paragraph [ref=e141]: Start with the property and what is already there.
+          - button "02 Floor plans & spatial design Turn needs, constraints and circulation into a resolved layout." [ref=e144] [cursor=pointer]:
+            - generic [ref=e145]: "02"
+            - strong [ref=e146]: Floor plans & spatial design
+            - paragraph [ref=e147]: Turn needs, constraints and circulation into a resolved layout.
+          - button "03 Exterior elevations Understand how the project sits, looks and meets the existing building." [ref=e150] [cursor=pointer]:
+            - generic [ref=e151]: "03"
+            - strong [ref=e152]: Exterior elevations
+            - paragraph [ref=e153]: Understand how the project sits, looks and meets the existing building.
+          - button "04 Building sections Show the relationships that a plan alone cannot explain." [ref=e156] [cursor=pointer]:
+            - generic [ref=e157]: "04"
+            - strong [ref=e158]: Building sections
+            - paragraph [ref=e159]: Show the relationships that a plan alone cannot explain.
+          - button "05 Drawing details & coordination Clarify the important junctions, assemblies and project information." [ref=e162] [cursor=pointer]:
+            - generic [ref=e163]: "05"
+            - strong [ref=e164]: Drawing details & coordination
+            - paragraph [ref=e165]: Clarify the important junctions, assemblies and project information.
+      - paragraph [ref=e168]: The exact drawing scope depends on the project and the requirements that apply to it.
+    - generic [ref=e169]:
+      - generic [ref=e170]:
+        - generic [ref=e171]: A GOOD PLACE TO START
+        - generic [ref=e172]: NO. 03
+      - generic [ref=e173]:
+        - generic [ref=e174]: “
+        - heading "You do not need to arrive with a finished plan." [level=2] [ref=e175]
+      - generic [ref=e176]:
+        - paragraph [ref=e177]: Bring the property, the idea and whatever you already have. Jordan can help define the drawing scope and identify the next practical step.
+        - link "Tell Jordan what you’re thinking" [ref=e178] [cursor=pointer]:
+          - /url: "#contact"
+    - generic [ref=e181]:
+      - generic [ref=e182]:
+        - generic [ref=e183]:
+          - generic "Kewell Building Design" [ref=e184]
+          - generic [ref=e189]: JK
+        - generic [ref=e190]:
+          - generic [ref=e191]: 44.3894° N
+          - generic [ref=e192]: 79.6903° W
+      - generic [ref=e193]:
+        - paragraph [ref=e194]: Direct, thoughtful, local
+        - heading "The person drawing it should understand why you’re building it." [level=2] [ref=e195]
+        - paragraph [ref=e196]: "Jordan Kewell is a Barrie-based building designer focused on turning early project ideas into clear, useful drawings. The experience is personal by design: a direct conversation, careful thinking, and documentation that makes the project easier to understand."
+        - generic [ref=e197]:
+          - generic [ref=e198]:
+            - term [ref=e199]: Based in
+            - definition [ref=e200]: Barrie, Ontario
+          - generic [ref=e201]:
+            - term [ref=e202]: Work
+            - definition [ref=e203]: Building design & permit drawings
+          - generic [ref=e204]:
+            - term [ref=e205]: Start with
+            - definition [ref=e206]: Your idea, address & questions
+    - generic [ref=e207]:
+      - generic [ref=e208]:
+        - generic [ref=e209]:
+          - generic [ref=e210]: START A PROJECT
+          - generic [ref=e211]: JK—CONTACT
+        - paragraph [ref=e212]: The first line is yours
+        - heading "What are you thinking about building?" [level=2] [ref=e213]
+        - paragraph [ref=e214]: Send Jordan the outline. A polished brief is not required.
+        - img "Interactive addition building study" [ref=e216]
+      - generic [ref=e220]:
+        - paragraph [ref=e221]:
+          - generic [ref=e222]:
+            - text: "Don’t fill this out:"
+            - textbox "Don’t fill this out:" [ref=e223]
+        - generic "Step 1 of 3" [ref=e224]:
+          - generic [ref=e225]: "01"
+          - generic [ref=e228]: "03"
+        - group "What are you thinking about?" [ref=e229]:
+          - paragraph [ref=e231]: Choose the closest fit. It does not need to be fully figured out.
+          - generic [ref=e232]:
+            - generic [ref=e233] [cursor=pointer]:
+              - radio "Addition Selected" [checked] [ref=e234]
+              - generic [ref=e235]: Addition
+              - generic [ref=e236]: Selected
+            - generic [ref=e237] [cursor=pointer]:
+              - radio "Renovation Choose" [ref=e238]
+              - generic [ref=e239]: Renovation
+              - generic [ref=e240]: Choose
+            - generic [ref=e241] [cursor=pointer]:
+              - radio "Deck Choose" [ref=e242]
+              - generic [ref=e243]: Deck
+              - generic [ref=e244]: Choose
+            - generic [ref=e245] [cursor=pointer]:
+              - radio "New Home Choose" [ref=e246]
+              - generic [ref=e247]: New Home
+              - generic [ref=e248]: Choose
+            - generic [ref=e249] [cursor=pointer]:
+              - radio "Not Sure Yet Choose" [ref=e250]
+              - generic [ref=e251]: Not Sure Yet
+              - generic [ref=e252]: Choose
+        - button "Next" [ref=e254] [cursor=pointer]
+  - contentinfo [ref=e257]:
+    - generic [ref=e258]:
+      - generic "Kewell Building Design" [ref=e259]:
+        - generic [ref=e264]:
+          - strong [ref=e265]: KEWELL
+          - generic [ref=e266]: BUILDING DESIGN
+      - link "Back to top" [ref=e267] [cursor=pointer]:
+        - /url: "#top"
+    - generic [ref=e271]: KEWELL
+    - generic [ref=e272]:
+      - generic [ref=e273]: © 2026 Kewell Building Design
+      - generic [ref=e274]: Barrie, Ontario
+      - link "Privacy" [ref=e275] [cursor=pointer]:
+        - /url: /privacy.html
+      - generic [ref=e276]: Site by Lakeside

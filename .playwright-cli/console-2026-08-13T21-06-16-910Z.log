@@ -1,0 +1,70 @@
+[     681ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-3RGHDBNU.js?v=fa72eb94:19834
+[  136713ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-3RGHDBNU.js?v=fa72eb94:19834
+[  164136ms] [LOG] THREE.WebGLRenderer: Context Lost. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-D5TTBW66.js?v=fa72eb94:40679
+[  164136ms] [LOG] THREE.WebGLRenderer: Context Lost. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-D5TTBW66.js?v=fa72eb94:40679
+[  164137ms] [LOG] THREE.WebGLRenderer: Context Lost. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-D5TTBW66.js?v=fa72eb94:40679
+[  164137ms] [LOG] THREE.WebGLRenderer: Context Lost. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-D5TTBW66.js?v=fa72eb94:40679
+[  183120ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-3RGHDBNU.js?v=fa72eb94:19834
+[  260648ms] [ERROR] React has detected a change in the order of Hooks called by %s. This will lead to bugs and errors if not fixed. For more information, read the Rules of Hooks: https://react.dev/link/rules-of-hooks
+
+   Previous render            Next render
+   ------------------------------------------------------
+%s   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ CameraRig 1. useRef                     useRef
+2. useContext                 useContext
+3. useRef                     useRef
+4. useLayoutEffect            useMemo
+ @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:3916
+[  260655ms] Error: Rendered more hooks than during the previous render.
+    at xe (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:4025:159)
+    at Qn (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:4437:17)
+    at ta (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:4202:13)
+    at Object.useSyncExternalStore (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:8343:51)
+    at exports.useSyncExternalStore (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-TAJOU4CS.js?v=fa72eb94:962:36)
+    at exports.useSyncExternalStoreWithSelector (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:167:21)
+    at useStoreWithEqualityFn (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:231:17)
+    at useBoundStoreWithEqualityFn (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:243:85)
+    at useThree (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:1329:20)
+    at CameraRig (http://127.0.0.1:5173/src/components/BlueprintHouse.tsx?t=1786655437441:261:20)
+[  260658ms] Error: Rendered more hooks than during the previous render.
+    at xe (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:4025:159)
+    at Qn (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:4437:17)
+    at ta (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:4202:13)
+    at Object.useSyncExternalStore (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:8343:51)
+    at exports.useSyncExternalStore (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-TAJOU4CS.js?v=fa72eb94:962:36)
+    at exports.useSyncExternalStoreWithSelector (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:167:21)
+    at useStoreWithEqualityFn (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:231:17)
+    at useBoundStoreWithEqualityFn (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:243:85)
+    at useThree (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:1329:20)
+    at CameraRig (http://127.0.0.1:5173/src/components/BlueprintHouse.tsx?t=1786655437441:261:20)
+[  260658ms] Error: Rendered more hooks than during the previous render.
+    at xe (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:4025:159)
+    at Qn (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:4437:17)
+    at ta (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:4202:13)
+    at Object.useSyncExternalStore (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:8343:51)
+    at exports.useSyncExternalStore (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-TAJOU4CS.js?v=fa72eb94:962:36)
+    at exports.useSyncExternalStoreWithSelector (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:167:21)
+    at useStoreWithEqualityFn (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:231:17)
+    at useBoundStoreWithEqualityFn (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:243:85)
+    at useThree (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:1329:20)
+    at CameraRig (http://127.0.0.1:5173/src/components/BlueprintHouse.tsx?t=1786655437441:261:20)
+[  260721ms] Error: Rendered more hooks than during the previous render.
+    at xe (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:4025:159)
+    at Qn (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:4437:17)
+    at ta (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:4202:13)
+    at Object.useSyncExternalStore (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:8343:51)
+    at exports.useSyncExternalStore (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-TAJOU4CS.js?v=fa72eb94:962:36)
+    at exports.useSyncExternalStoreWithSelector (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:167:21)
+    at useStoreWithEqualityFn (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:231:17)
+    at useBoundStoreWithEqualityFn (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:243:85)
+    at useThree (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-HQ265HKT.js?v=fa72eb94:1329:20)
+    at CameraRig (http://127.0.0.1:5173/src/components/BlueprintHouse.tsx?t=1786655437441:261:20)
+[  260721ms] [WARNING] %s
+
+%s
+ An error occurred in the <CanvasImpl> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-3RGHDBNU.js?v=fa72eb94:6697
+[  261419ms] [LOG] THREE.WebGLRenderer: Context Lost. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-D5TTBW66.js?v=fa72eb94:40679
+[  261419ms] [LOG] THREE.WebGLRenderer: Context Lost. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-D5TTBW66.js?v=fa72eb94:40679
+[  261419ms] [LOG] THREE.WebGLRenderer: Context Lost. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-D5TTBW66.js?v=fa72eb94:40679
+[  261419ms] [LOG] THREE.WebGLRenderer: Context Lost. @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-D5TTBW66.js?v=fa72eb94:40679
