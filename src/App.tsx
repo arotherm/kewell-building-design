@@ -50,6 +50,8 @@ function App() {
   const [activeLayer, setActiveLayer] = useState<(typeof services)[number]['layer'] | null>(null)
   const [menuOpen, setMenuOpen] = useState(false)
   const storyRef = useRef<HTMLElement>(null)
+  const menuButtonRef = useRef<HTMLButtonElement>(null)
+  const mobileMenuRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     const story = storyRef.current
@@ -73,6 +75,38 @@ function App() {
 
   useEffect(() => {
     document.body.classList.toggle('menu-open', menuOpen)
+    const main = document.querySelector('main')
+    const footer = document.querySelector('footer')
+    if (menuOpen) {
+      main?.setAttribute('inert', '')
+      footer?.setAttribute('inert', '')
+      window.setTimeout(() => mobileMenuRef.current?.querySelector<HTMLAnchorElement>('a')?.focus(), 50)
+    } else {
+      main?.removeAttribute('inert')
+      footer?.removeAttribute('inert')
+    }
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (!menuOpen) return
+      if (event.key === 'Escape') {
+        setMenuOpen(false)
+        menuButtonRef.current?.focus()
+      }
+      if (event.key === 'Tab' && mobileMenuRef.current) {
+        const focusable = [...mobileMenuRef.current.querySelectorAll<HTMLElement>('a[href], button:not([disabled])')]
+        if (!focusable.length) return
+        const first = focusable[0]
+        const last = focusable[focusable.length - 1]
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus() }
+        if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus() }
+      }
+    }
+    document.addEventListener('keydown', onKeyDown)
+    return () => {
+      document.body.classList.remove('menu-open')
+      main?.removeAttribute('inert')
+      footer?.removeAttribute('inert')
+      document.removeEventListener('keydown', onKeyDown)
+    }
   }, [menuOpen])
 
   const selectProject = (type: ProjectType) => {
@@ -93,12 +127,12 @@ function App() {
           <a href="#about">About</a>
           <a href="#contact" className="nav-cta">Discuss a project <ArrowUpRight size={15} /></a>
         </nav>
-        <button className="menu-button" type="button" aria-expanded={menuOpen} aria-controls="mobile-menu" onClick={() => setMenuOpen(!menuOpen)}>
+        <button ref={menuButtonRef} className="menu-button" type="button" aria-expanded={menuOpen} aria-controls="mobile-menu" onClick={() => setMenuOpen(!menuOpen)}>
           <span>{menuOpen ? 'Close' : 'Menu'}</span>{menuOpen ? <X size={20} /> : <Menu size={20} />}
         </button>
       </header>
 
-      <div className={`mobile-menu ${menuOpen ? 'is-open' : ''}`} id="mobile-menu" aria-hidden={!menuOpen}>
+      <div ref={mobileMenuRef} className={`mobile-menu ${menuOpen ? 'is-open' : ''}`} id="mobile-menu" aria-hidden={!menuOpen} role="dialog" aria-modal="true" aria-label="Site menu">
         <div className="mobile-menu__index"><span>MENU</span><span>JK—001</span></div>
         {['Approach', 'Drawings', 'About', 'Contact'].map((item, index) => (
           <a key={item} href={`#${item.toLowerCase()}`} onClick={() => setMenuOpen(false)}><span>0{index + 1}</span>{item}<ArrowUpRight /></a>

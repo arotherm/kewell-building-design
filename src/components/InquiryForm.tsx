@@ -49,8 +49,11 @@ export function InquiryForm({ projectType, onProjectTypeChange }: InquiryFormPro
   return (
     <form className="inquiry-form" name="project-inquiry" method="POST" data-netlify="true" onSubmit={handleSubmit}>
       <input type="hidden" name="form-name" value="project-inquiry" />
-      <p className="hidden-field">
-        <label>Don’t fill this out: <input name="bot-field" /></label>
+      <input type="hidden" name="projectType" value={projectType} />
+      <input type="hidden" name="location" value={location} />
+      <input type="hidden" name="projectDetails" value={details} />
+      <p className="hidden-field" aria-hidden="true">
+        <label>Don’t fill this out: <input name="bot-field" tabIndex={-1} autoComplete="off" /></label>
       </p>
 
       <div className="form-progress" aria-label={`Step ${step} of 3`}>
@@ -87,11 +90,11 @@ export function InquiryForm({ projectType, onProjectTypeChange }: InquiryFormPro
           <p>A location and a few plain-language details are enough to start.</p>
           <label className="text-field">
             <span>Project location</span>
-            <input name="location" value={location} onChange={(event) => setLocation(event.target.value)} placeholder="City or municipality" required />
+            <input value={location} onChange={(event) => setLocation(event.target.value)} placeholder="City or municipality" required />
           </label>
           <label className="text-field">
             <span>What would you like to change or build?</span>
-            <textarea name="projectDetails" value={details} onChange={(event) => setDetails(event.target.value)} placeholder="Tell Jordan what you know so far…" rows={5} required />
+            <textarea value={details} onChange={(event) => setDetails(event.target.value)} placeholder="Tell Jordan what you know so far…" rows={5} required />
           </label>
         </fieldset>
       )}
