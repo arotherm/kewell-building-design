@@ -122,8 +122,8 @@ function House({ progress, projectType, activeLayer, mode }: BlueprintHouseProps
         </>
       )}
 
-      <Part position={[-2.05, secondStorey ? 7.9 : 4.95, 0]} start={[-6.8, 11.5, 0]} scale={[4.7, 0.22, 7.2 + additionDepth]} color={palette.ink} progress={p} threshold={0.46} layer="elevation" activeLayer={activeLayer ?? null} rotation={[0, 0, -0.56]} />
-      <Part position={[2.05, secondStorey ? 7.9 : 4.95, 0]} start={[6.8, 11.5, 0]} scale={[4.7, 0.22, 7.2 + additionDepth]} color={palette.ink} progress={p} threshold={0.49} layer="elevation" activeLayer={activeLayer ?? null} rotation={[0, 0, 0.56]} />
+      <Part position={[-2.05, secondStorey ? 7.9 : 4.95, 0]} start={[-6.8, 11.5, 0]} scale={[4.7, 0.22, 7.2 + additionDepth]} color={palette.ink} progress={p} threshold={0.46} layer="elevation" activeLayer={activeLayer ?? null} rotation={[0, 0, 0.56]} />
+      <Part position={[2.05, secondStorey ? 7.9 : 4.95, 0]} start={[6.8, 11.5, 0]} scale={[4.7, 0.22, 7.2 + additionDepth]} color={palette.ink} progress={p} threshold={0.49} layer="elevation" activeLayer={activeLayer ?? null} rotation={[0, 0, -0.56]} />
 
       <Window position={[-2.2, 2.05, 3.2 + additionDepth / 2]} progress={p} activeLayer={activeLayer ?? null} wide />
       <Window position={[1.15, 2.05, 3.2 + additionDepth / 2]} progress={p} activeLayer={activeLayer ?? null} />
