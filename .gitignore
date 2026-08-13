@@ -3,4 +3,5 @@ dist
 .netlify
 .DS_Store
 output/playwright/
+.playwright-cli/
 *.local
